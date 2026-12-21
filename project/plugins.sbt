@@ -2,13 +2,13 @@ addSbtPlugin("org.scalameta" % "sbt-scalafmt" % "2.6.2")
 addSbtPlugin("org.typelevel" % "sbt-tpolecat" % "0.5.7")
 // 3.6.x is required by Scala 3.9 (the project's Scala version)
 addSbtPlugin("org.wartremover" % "sbt-wartremover" % "3.6.3")
-addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.3.2")
+addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.4.0")
 addSbtPlugin("com.eed3si9n" % "sbt-salad-days" % "0.2.0")
 
 addSbtPlugin("org.portable-scala" % "sbt-scalajs-crossproject" % "1.4.0")
 addSbtPlugin("org.portable-scala" % "sbt-scala-native-crossproject" % "1.4.0")
-addSbtPlugin("org.scala-js" % "sbt-scalajs" % "1.22.0")
-addSbtPlugin("org.scala-native" % "sbt-scala-native" % "0.5.12")
+addSbtPlugin("org.scala-js" % "sbt-scalajs" % "1.23.0")
+addSbtPlugin("org.scala-native" % "sbt-scala-native" % "0.5.14")
 
 // https://github.com/typelevel/sbt-tpolecat/issues/291
 libraryDependencies += "org.typelevel" %% "scalac-options" % "0.1.11"
